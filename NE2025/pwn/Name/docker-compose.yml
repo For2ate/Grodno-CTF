@@ -1,0 +1,10 @@
+services:
+  name:
+    build: .
+    image: name_pwn:latest 
+    container_name: name_pwn_container
+    ports:
+      - "13002:5000"
+    privileged: true 
+    environment:
+      - JAIL_ENV_FLAG_VAL=grodno{PHR33d_s3ss10N_S71LL_Gr337z}
